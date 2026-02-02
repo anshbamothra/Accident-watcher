@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Dataset
+dataset/
+runs/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
